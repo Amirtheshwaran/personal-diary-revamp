@@ -20,4 +20,4 @@ The first time you run it, you will be prompted to set a password. After that, t
 
 - `server.py`: Standard library HTTP server and API routing (SQLite CRUD, PBKDF2-SHA256 password hashing).
 - `static/`: Frontend interface (HTML, CSS, vanilla JS, and bundled fonts). No CDN calls or npm build step.
-- `data/diary.db`: SQLite database generated on launch. To back up your diary, simply copy this file.
+- `data/diary.db`: SQLite database generated on launch. To back up your diary, copy this file. Note that the database file itself is unencrypted SQLite on `127.0.0.1:8420`; the password gates access to the web UI rather than encrypting records at rest.
